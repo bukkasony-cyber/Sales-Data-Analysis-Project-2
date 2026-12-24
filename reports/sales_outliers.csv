@@ -1,0 +1,3 @@
+OrderDate,Category,Region,UnitsSold,UnitPrice,Sales,Month
+2024-12-01,Furniture,West,200,750,150000,12
+2025-12-01,Furniture,West,210,750,157500,12
